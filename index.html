@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Nothing may be sent anywhere: only this site's own files load, and no data goes out. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; media-src 'self' blob: mediastream:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1f6f6b">
+<title>Runboard test</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<script src="dogs.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><span class="title">Runboard test</span><span class="sub">made-up dogs</span><span id="ready"></span></header>
+<main id="main"><p class="hint">Loading...</p></main>
+<nav id="tabs">
+  <button data-v="today">Today</button>
+  <button data-v="runs">Runs</button>
+  <button data-v="faces">Faces</button>
+  <button data-v="types">Types</button>
+  <button data-v="test">Test</button>
+</nav>
+</body>
+</html>
