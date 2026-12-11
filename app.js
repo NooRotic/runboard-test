@@ -549,7 +549,7 @@ function viewTest() {
         btn('Send in 10 s', () => notify('Runboard test, from your pocket', 'The phone was locked and this still reached the watch.', 10000))),
       h('p', { class: 'hint' }, 'Pass: lock the phone, put it in your pocket, and the watch buzzes and shows it.'),
       h('p', { class: 'hint' }, `Bonus: on the watch, tap Ask and say "Biscuit T". An answer with a run should come back. Also try "${label(findDog(10))}": its enemy is in the same yard.`),
-      h('p', { class: 'hint' }, 'If it is a Galaxy Watch: in the Galaxy Wearable app, allow notifications from Chrome, and pick "Always show on both" if it is offered. Install this page from Chrome, not Samsung Internet.')),
+      h('p', { class: 'hint' }, 'Nothing on a Galaxy Watch? In the Galaxy Wearable app go to Watch settings > Notifications > App notifications, show All, and turn on Runboard and Chrome. Both are off by default. (The Apps screen lists only apps on the watch, so they are not there.) While the phone is in your hand the watch stays quiet; that is normal. Install this page from Chrome, not Samsung Internet.')),
     sec('4. No signal',
       h('p', {}, `Saved for no signal: ${cached ? 'yes' : 'not yet (open the app once more)'}`),
       h('p', { class: 'hint' }, 'Pass: airplane mode on, close the app fully, open it again. The dogs are still there.')),

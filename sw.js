@@ -2,7 +2,7 @@
 // posts notifications, and answers "Ask" replies from the watch.
 importScripts('dogs.js');
 
-const CACHE = 'rbtest-v1';
+const CACHE = 'rbtest-v2';
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'dogs.js', 'manifest.webmanifest',
   'icon-192.png', 'icon-512.png', 'icon-maskable.png', 'badge-96.png'];
 const TAG = 'runboard';
